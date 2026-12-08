@@ -1,0 +1,71 @@
+/* Header and Footer Styles 
+Colors: 
+    Primary: #000000
+    Secondary: #FFFFFF
+    Accent 1: #E87524
+    Accent 2: #4A9FE8
+
+Fonts:
+    Heading: Cinzel
+    Body(Paragraph): Source Sans 3
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+#content {
+    background-color: #ffffff;
+    margin: 10px auto;
+    width: 1050px;
+    padding: 20px;
+    border-radius: 2%;
+}
+
+/* Header Styles */
+header {
+    background-color: #4a9fe8;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+}
+#logo {
+    width: 440px;
+    height: 150px;
+    display: flex;
+}
+
+nav {
+    display: flex;
+    justify-content:space-evenly;
+}
+
+nav a{
+    color: #000000;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+    width: 150px;
+    border-radius: 50px;
+}
+
+nav a:hover {
+    background-color: #e87524;
+    transition: background-color 0.3s;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #4a9fe8;
+    color: #000000;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 20px;
+}
